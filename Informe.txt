@@ -1,0 +1,31 @@
+Informe – Trabajo Práctico 0 - Programación I
+
+Encapsulamiento aplicado:
+
+Todos los atributos de las clases (Estudiante, Materia, Carrera) fueron declarados como private.
+
+Se implementaron métodos getters y setters para acceder y modificar los atributos de forma controlada.
+
+En los setters se agregaron validaciones para asegurar que los datos sean correctos antes de asignarlos.
+
+Relaciones entre clases:
+
+Estudiante – Materia: cada estudiante tiene un listado de materias (List<Materia>).
+
+Carrera – Estudiante: una carrera contiene un listado de estudiantes (List<Estudiante>).
+
+Universidad – Estudiante (opcional según enunciado): la universidad puede tener un listado de estudiantes.
+
+Esto permite que un estudiante tenga varias materias y que una carrera agrupe varios estudiantes.
+
+Validaciones en los setters:
+
+En Estudiante:
+
+La edad debe ser mayor a 16.
+
+El nombre y apellido no pueden estar vacíos.
+
+En Materia:
+
+La calificación debe estar entre 0 y 10.
